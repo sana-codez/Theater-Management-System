@@ -171,7 +171,7 @@ Real-time seat availability updates.
 
 👨‍💻 Author
 
-**Sana Badager**
+Sana Badager
 
 Computer Science Student | Aspiring AI Engineer
 
