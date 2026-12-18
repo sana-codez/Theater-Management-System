@@ -82,9 +82,6 @@ Screenshots of the application are included below.
 ### 7. Booking History
 ![Booking History](screenshots/booking-history.png)
 
-### 8. Admin Movie Management
-![Admin Movie Management](screenshots/admin.png)
-
 ## 💻 Installation and Setup
 
 ### Prerequisites
