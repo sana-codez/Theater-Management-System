@@ -94,7 +94,7 @@ Screenshots of the application are included below.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/sana2006-dotcom/Theater-Management-System.git
+git clone https://github.com/sana-codez/Theater-Management-System.git
 ```
 
 ### Step 2: Move the Project
